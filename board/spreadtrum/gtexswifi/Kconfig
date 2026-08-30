@@ -1,0 +1,15 @@
+if TARGET_GTEXSWIFI
+
+config SYS_BOARD
+	default "gtexswifi"
+
+config SYS_VENDOR
+	default "spreadtrum"
+
+config SYS_SOC
+	default "sc8830"
+
+config SYS_CONFIG_NAME
+	default "gtexswifi"
+
+endif
